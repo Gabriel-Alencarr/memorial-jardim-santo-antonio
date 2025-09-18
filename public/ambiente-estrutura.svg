@@ -1,0 +1,97 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wallGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F8F8FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F0F0F0;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="floorGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5F5DC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E6E6FA;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="ceilingGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF8DC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F0E68C;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Fundo -->
+  <rect width="400" height="300" fill="#E6E6FA"/>
+  
+  <!-- Chão -->
+  <rect x="0" y="200" width="400" height="100" fill="url(#floorGradient)"/>
+  
+  <!-- Parede esquerda -->
+  <rect x="0" y="50" width="150" height="150" fill="url(#wallGradient)" stroke="#D3D3D3" stroke-width="1"/>
+  
+  <!-- Parede direita -->
+  <rect x="250" y="50" width="150" height="150" fill="url(#wallGradient)" stroke="#D3D3D3" stroke-width="1"/>
+  
+  <!-- Teto -->
+  <path d="M0,50 L200,20 L400,50 Z" fill="url(#ceilingGradient)" stroke="#DAA520" stroke-width="1"/>
+  
+  <!-- Porta principal -->
+  <rect x="180" y="120" width="40" height="80" fill="#8B4513" stroke="#654321" stroke-width="2"/>
+  <rect x="190" y="130" width="20" height="60" fill="#DAA520"/>
+  <circle cx="210" cy="160" r="2" fill="#FFD700"/>
+  
+  <!-- Janelas -->
+  <rect x="30" y="80" width="25" height="35" fill="#87CEEB" opacity="0.8" stroke="#4682B4" stroke-width="1"/>
+  <rect x="60" y="80" width="25" height="35" fill="#87CEEB" opacity="0.8" stroke="#4682B4" stroke-width="1"/>
+  
+  <rect x="315" y="80" width="25" height="35" fill="#87CEEB" opacity="0.8" stroke="#4682B4" stroke-width="1"/>
+  <rect x="345" y="80" width="25" height="35" fill="#87CEEB" opacity="0.8" stroke="#4682B4" stroke-width="1"/>
+  
+  <!-- Cortinas -->
+  <path d="M30,80 Q40,60 50,80" fill="#8B4513" opacity="0.7"/>
+  <path d="M60,80 Q70,60 80,80" fill="#8B4513" opacity="0.7"/>
+  <path d="M315,80 Q325,60 335,80" fill="#8B4513" opacity="0.7"/>
+  <path d="M345,80 Q355,60 365,80" fill="#8B4513" opacity="0.7"/>
+  
+  <!-- Lustre central -->
+  <circle cx="200" cy="40" r="8" fill="#FFD700" stroke="#DAA520" stroke-width="1"/>
+  <line x1="200" y1="48" x2="200" y2="60" stroke="#8B4513" stroke-width="2"/>
+  <circle cx="200" cy="60" r="12" fill="#FFD700" opacity="0.8"/>
+  
+  <!-- Poltronas -->
+  <rect x="80" y="170" width="30" height="20" fill="#8B4513" rx="5"/>
+  <rect x="85" y="165" width="20" height="10" fill="#8B4513" rx="3"/>
+  
+  <rect x="290" y="170" width="30" height="20" fill="#8B4513" rx="5"/>
+  <rect x="295" y="165" width="20" height="10" fill="#8B4513" rx="3"/>
+  
+  <!-- Mesa central -->
+  <rect x="160" y="180" width="80" height="15" fill="#8B4513" rx="3"/>
+  <rect x="170" y="175" width="60" height="5" fill="#654321"/>
+  
+  <!-- Vasos com flores -->
+  <rect x="100" y="185" width="8" height="15" fill="#8B4513"/>
+  <circle cx="104" cy="180" r="6" fill="#FF69B4"/>
+  <circle cx="100" cy="178" r="4" fill="#FF1493"/>
+  <circle cx="108" cy="178" r="4" fill="#FF1493"/>
+  
+  <rect x="292" y="185" width="8" height="15" fill="#8B4513"/>
+  <circle cx="296" cy="180" r="6" fill="#FF69B4"/>
+  <circle cx="292" cy="178" r="4" fill="#FF1493"/>
+  <circle cx="300" cy="178" r="4" fill="#FF1493"/>
+  
+  <!-- Tapete -->
+  <rect x="140" y="210" width="120" height="40" fill="#8B4513" opacity="0.3" rx="10"/>
+  
+  <!-- Ar condicionado -->
+  <rect x="50" y="60" width="40" height="8" fill="#C0C0C0" rx="2"/>
+  <rect x="310" y="60" width="40" height="8" fill="#C0C0C0" rx="2"/>
+  
+  <!-- Quadros na parede -->
+  <rect x="20" y="100" width="30" height="20" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+  <rect x="22" y="102" width="26" height="16" fill="#F5F5DC"/>
+  
+  <rect x="350" y="100" width="30" height="20" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+  <rect x="352" y="102" width="26" height="16" fill="#F5F5DC"/>
+  
+  <!-- Plantas decorativas -->
+  <rect x="70" y="190" width="6" height="10" fill="#8B4513"/>
+  <circle cx="73" cy="185" r="8" fill="#32CD32"/>
+  
+  <rect x="324" y="190" width="6" height="10" fill="#8B4513"/>
+  <circle cx="327" cy="185" r="8" fill="#32CD32"/>
+</svg>

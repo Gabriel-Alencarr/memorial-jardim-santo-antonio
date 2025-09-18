@@ -1,0 +1,123 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="buildingGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5F5F5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E8E8E8;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="guardGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4169E1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0000CD;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cameraGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2F4F4F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1C1C1C;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Fundo noturno -->
+  <rect width="400" height="300" fill="#191970"/>
+  
+  <!-- Estrelas -->
+  <circle cx="50" cy="30" r="1" fill="white"/>
+  <circle cx="80" cy="20" r="1" fill="white"/>
+  <circle cx="120" cy="25" r="1" fill="white"/>
+  <circle cx="200" cy="15" r="1" fill="white"/>
+  <circle cx="280" cy="30" r="1" fill="white"/>
+  <circle cx="320" cy="20" r="1" fill="white"/>
+  <circle cx="350" cy="25" r="1" fill="white"/>
+  
+  <!-- Lua -->
+  <circle cx="350" cy="50" r="15" fill="#F0F8FF"/>
+  
+  <!-- Edifício principal -->
+  <rect x="100" y="80" width="200" height="180" fill="url(#buildingGradient)" stroke="#D0D0D0" stroke-width="2"/>
+  
+  <!-- Portão principal -->
+  <rect x="180" y="200" width="40" height="60" fill="#2C3E50" stroke="#34495E" stroke-width="2"/>
+  <rect x="190" y="210" width="20" height="40" fill="#E8E8E8"/>
+  
+  <!-- Janelas iluminadas -->
+  <rect x="120" y="100" width="15" height="20" fill="#FFD700" opacity="0.8"/>
+  <rect x="145" y="100" width="15" height="20" fill="#FFD700" opacity="0.8"/>
+  <rect x="240" y="100" width="15" height="20" fill="#FFD700" opacity="0.8"/>
+  <rect x="265" y="100" width="15" height="20" fill="#FFD700" opacity="0.8"/>
+  
+  <!-- Janelas escuras -->
+  <rect x="120" y="130" width="15" height="20" fill="#2C3E50"/>
+  <rect x="145" y="130" width="15" height="20" fill="#2C3E50"/>
+  <rect x="240" y="130" width="15" height="20" fill="#2C3E50"/>
+  <rect x="265" y="130" width="15" height="20" fill="#2C3E50"/>
+  
+  <!-- Câmeras de segurança -->
+  <circle cx="110" cy="90" r="8" fill="url(#cameraGradient)"/>
+  <rect x="106" y="86" width="8" height="8" fill="#1C1C1C"/>
+  <circle cx="110" cy="90" r="3" fill="#00FF00"/>
+  
+  <circle cx="290" cy="90" r="8" fill="url(#cameraGradient)"/>
+  <rect x="286" y="86" width="8" height="8" fill="#1C1C1C"/>
+  <circle cx="290" cy="90" r="3" fill="#00FF00"/>
+  
+  <!-- Guarda de segurança -->
+  <circle cx="220" cy="150" r="8" fill="#FDBCB4"/>
+  <rect x="215" y="158" width="10" height="15" fill="url(#guardGradient)"/>
+  <rect x="213" y="173" width="14" height="8" fill="#2F4F4F"/>
+  <rect x="210" y="181" width="20" height="3" fill="#8B4513"/>
+  
+  <!-- Rádio do guarda -->
+  <rect x="225" y="160" width="4" height="6" fill="#696969"/>
+  <line x1="229" y1="163" x2="232" y2="163" stroke="#FFD700" stroke-width="1"/>
+  
+  <!-- Lanterna -->
+  <rect x="205" y="165" width="3" height="8" fill="#FFD700"/>
+  <circle cx="206.5" cy="163" r="2" fill="#FFFF00"/>
+  
+  <!-- Poste de luz -->
+  <rect x="50" y="180" width="4" height="60" fill="#696969"/>
+  <rect x="45" y="180" width="14" height="3" fill="#FFD700"/>
+  <circle cx="52" cy="178" r="6" fill="#FFFF00" opacity="0.8"/>
+  
+  <rect x="346" y="180" width="4" height="60" fill="#696969"/>
+  <rect x="341" y="180" width="14" height="3" fill="#FFD700"/>
+  <circle cx="348" cy="178" r="6" fill="#FFFF00" opacity="0.8"/>
+  
+  <!-- Cerca de segurança -->
+  <rect x="80" y="220" width="240" height="4" fill="#696969"/>
+  <rect x="85" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="95" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="105" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="115" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="125" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="135" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="145" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="155" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="165" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="175" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="185" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="195" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="205" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="215" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="225" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="235" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="245" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="255" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="265" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="275" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="285" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="295" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="305" y="200" width="2" height="24" fill="#696969"/>
+  <rect x="315" y="200" width="2" height="24" fill="#696969"/>
+  
+  <!-- Placa de identificação -->
+  <rect x="170" y="70" width="60" height="15" fill="#FF0000" stroke="#8B0000" stroke-width="1"/>
+  <text x="200" y="80" text-anchor="middle" font-family="Arial" font-size="6" fill="white">SEGURANÇA 24H</text>
+  
+  <!-- Sistema de alarme -->
+  <rect x="130" y="120" width="20" height="15" fill="#FF0000" stroke="#8B0000" stroke-width="1"/>
+  <circle cx="140" cy="127" r="3" fill="#FF0000"/>
+  <text x="140" y="130" text-anchor="middle" font-family="Arial" font-size="4" fill="white">!</text>
+  
+  <!-- Controle de acesso -->
+  <rect x="250" y="120" width="20" height="15" fill="#32CD32" stroke="#228B22" stroke-width="1"/>
+  <rect x="255" y="125" width="10" height="5" fill="#000000"/>
+  <text x="260" y="130" text-anchor="middle" font-family="Arial" font-size="3" fill="white">RFID</text>
+</svg>
